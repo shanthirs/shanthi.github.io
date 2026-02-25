@@ -1,11 +1,11 @@
 # shanthi.github.io
 Senior WordPress Developer | CMS &amp; eCommerce Expert
 
-## Senior WordPress & WooCommerce Developer | Backend Architect
+## Project Manager & Senior WordPress & WooCommerce Developer | Backend Architect
 
 I’m a Senior WordPress & WooCommerce Backend Developer with **12+ years of experience** building scalable, secure, and integration-driven commerce platforms. I specialize in backend architecture, custom plugin development, complex WooCommerce customizations, and enterprise-grade system integrations.
 
-Most of my work is for enterprise and B2B platforms under NDA, so this profile focuses on **experience, architecture, and problem-solving** rather than public repositories.
+Most of my work is for enterprise and B2B platforms under NDA, so this profile focuses on **project handling, experience, architecture, and problem-solving** rather than public repositories.
 
 ## 🧠 What I Do Best
 
@@ -15,6 +15,10 @@ Most of my work is for enterprise and B2B platforms under NDA, so this profile f
 * B2B commerce logic (role-based pricing, contracts, credit limits)
 * Performance optimization & MySQL query tuning
 * Secure REST/AJAX handling (nonces, capabilities, auth)
+* Technical architecture planning & backlog remediation
+* Estimation, sprint planning & Agile delivery execution
+* Cross-team collaboration (design, QA, DevOps, stakeholders)
+* Code reviews, documentation & deployment workflow optimization
 
 ## 🛠️ Tech Stack
 
@@ -23,6 +27,8 @@ Most of my work is for enterprise and B2B platforms under NDA, so this profile f
 * Integrations: REST APIs, Webhooks, CSV/XML
 * Tools: WP-CLI, Cron Jobs, Query Monitor, Xdebug
 * Security: Capability checks, nonces, least-privilege access
+* Version Control & Workflow: Git, Branching strategy
+* Project Management: Agile/Scrum methodologies, Jira/Trello task tracking, requirement analysis, stakeholder communication
 
 ## 🚀 Selected Experience (Case-Study Style)
 
